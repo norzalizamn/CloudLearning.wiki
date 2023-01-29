@@ -14,9 +14,33 @@ Test for the infrastructure:
 * Code
 * Security
 * Costs
+Notify (person, team, system...)
+Approval management
+Protection against parallel executions (**Terraform**)
 
-[Linkedin Webinar](https://www.linkedin.com/video/event/urn:li:ugcPost:7019575359612284928/)
+## Terraform related tools
+Terraform code check:
+* Plan | verify | fmt
+* TFLint
 
+Drift
+* Terraform refresh
+* Driftctl
+
+Security & PaC:
+* Tfsec
+* Checkov
+* Terrascan
+* OPA
+
+CI/CD
+* Atlantis
+
+Costs:
+* Infracost
+
+[Linkedin Webinar](https://www.linkedin.com/video/event/urn:li:ugcPost:7019575359612284928/) by [Brainboard.com](https://www.brainboard.co/)
+[Brainboard.com](https://www.brainboard.co/)
 # Infrastructure as a Code
 * [Terraform](https://www.terraform.io/) by HCL <br>
 Support for multi-cloud Azure, AWS and GCP
