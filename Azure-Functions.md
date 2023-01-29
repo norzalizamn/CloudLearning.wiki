@@ -31,11 +31,24 @@ Admin
 User
 
 Different ways of pretecting Azure Functions
-* Identity Provider - AzureAD, Google, Microsoft, Gmail, Facebook
+* Identity Provider - AzureAD, Google, Microsoft, Gmail, Facebook, OpenID
 * API Management
+Authentication Options
+* Basic Authentication
+* Subscription Key
+* Client Certificate
+
+
 * Network/IP Restrictrions
 * Managed Identities - service principal
+Developers need to maintain Client Id, Keys & Secrets etc
+Developer can use Azure Key Vault but Apps/Services defined a way to access Key Vault
+
+App registration
+
 * Client certificates 
+X-ARR
+
 * Defender for Cloud
 * Log Analytics
 
