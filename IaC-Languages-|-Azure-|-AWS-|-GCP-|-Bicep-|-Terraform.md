@@ -18,7 +18,7 @@ Notify (person, team, system...)
 Approval management
 Protection against parallel executions (**Terraform**)
 
-repo: 
+repo: [awesome-terraform](https://github.com/shuaibiyy/awesome-terraform)
 ## Terraform related tools
 Terraform code check:
 * Plan | verify | fmt
